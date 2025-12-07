@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>RoboFleet Investment — Own the Future of Mobility</title>
+  <style>
+    /* Tesla-inspired minimal UI: neutral palette, large white space, strong typography */
+    :root{
+      --bg:#ffffff; --muted:#6b6b6b; --accent:#cc0000; --black:#111;
+      --container:1100px; --radius:6px;
+      --font-sans: 'Helvetica Neue', Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:var(--bg);color:var(--black);font-family:var(--font-sans);-webkit-font-smoothing:antialiased}
+
+    /* Header / Hero */
+    header.hero{height:88vh;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+    header.hero .hero-media{position:absolute;inset:0;background:#000 center/cover no-repeat}
+    header.hero .overlay{position:absolute;inset:0;background:linear-gradient(180deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0.35) 40%, rgba(255,255,255,0.02) 100%)}
+    .container{max-width:var(--container);margin:0 auto;padding:0 24px}
+
+    .hero-content{position:relative;z-index:3;color:#fff;text-align:left;display:flex;gap:40px;align-items:center}
+    .hero-copy{max-width:640px}
+    .hero h1{font-weight:300;font-size:48px;letter-spacing:0.6px;margin:0 0 12px}
+    .hero p{margin:0 0 22px;color:rgba(255,255,255,0.9);font-size:18px}
+
+    .btn{display:inline-block;padding:12px 26px;border-radius:4px;text-decoration:none;font-weight:600}
+    .btn-primary{background:var(--accent);color:#fff;border:0}
+    .btn-ghost{background:rgba(255,255,255,0.95);color:#000;border:0;margin-left:12px}
+
+    /* Sections */
+    section{padding:60px 0}
+    h2{font-size:34px;font-weight:300;margin:0 0 18px}
+    p.lead{color:var(--muted);font-size:18px;margin:0 0 18px}
+
+    .grid{display:grid;grid-template-columns:1fr 420px;gap:40px;align-items:center}
+    .card{background:#fff;border-radius:8px;padding:22px;box-shadow:0 6px 20px rgba(18,18,18,0.04);}
+
+    table{width:100%;border-collapse:collapse;margin-top:12px}
+    table th, table td{padding:14px;border-bottom:1px solid #efefef;text-align:left}
+    table th{background:#fafafa;font-weight:600}
+
+    ul.benefits{padding:0;margin:0;list-style:none}
+    ul.benefits li{padding:10px 0;border-bottom:1px dashed #f0f0f0;color:var(--muted)}
+
+    blockquote{margin:0;padding:18px;background:#fafafa;border-left:4px solid var(--accent);font-style:italic}
+
+    footer{padding:40px 0;text-align:center;color:var(--muted);font-size:15px}
+
+    /* Animations */
+    .fade-in{opacity:0;transform:translateY(14px);animation:fadeUp .8s ease forwards}
+    .delay-1{animation-delay:.12s}.delay-2{animation-delay:.24s}.delay-3{animation-delay:.36s}
+    @keyframes fadeUp{to{opacity:1;transform:none}}
+
+    /* Responsive */
+    @media (max-width:900px){.grid{grid-template-columns:1fr;}.hero h1{font-size:36px}}
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-media" id="heroMedia"></div>
+    <div class="overlay"></div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-copy fade-in delay-1">
+          <h1>Invest in the Future of Mobility</h1>
+          <p class="lead">Own a share in fully autonomous EV robotaxi fleets and earn passive income — choose weekly, monthly, or a flexible plan that fits your goals.</p>
+          <div>
+            <a class="btn btn-primary" href="mailto:contactrobotaxiteam@gmail.com">Join the Waitlist</a>
+            <a class="btn btn-ghost" href="#guide">View Investor Guide</a>
+          </div>
+        </div>
+        <!-- optional visual column could go here -- keep hero copy left-aligned like Tesla landing pages -->
+      </div>
+    </div>
+  </header>
+
+  <!-- HOW IT WORKS -->
+  <section id="how" class="container fade-in delay-2">
+    <h2>How It Works</h2>
+    <div class="grid">
+      <div>
+        <p class="lead">We make owning and earning from autonomous EV fleets simple. We buy, manage, and operate — you collect returns.</p>
+        <ol>
+          <li><strong>Invest</strong> — Pick your plan and fund a vehicle slot.</li>
+          <li><strong>Operate</strong> — RoboFleet handles charging, maintenance, deployment, and platform integration.</li>
+          <li><strong>Earn</strong> — Receive consistent payouts to your account on your chosen cadence.</li>
+        </ol>
+        <p style="margin-top:12px;color:var(--muted)"><em>Simple. Automated. Scalable.</em></p>
+      </div>
+
+      <div>
+        <div class="card">
+          <h3 style="margin-top:0">Quick Facts</h3>
+          <ul class="benefits">
+            <li>Hands-off ownership</li>
+            <li>Real-time fleet performance dashboard</li>
+            <li>Clean-energy EV fleet</li>
+            <li>SEC-aligned investment structure</li>
+            <li>Transparent, regular payouts</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANS -->
+  <section id="invest" class="container fade-in delay-3">
+    <h2>Investment Plans</h2>
+    <p class="lead">Choose the payout cadence that suits you. Minimums and durations are shown below.</p>
+    <div class="card">
+      <table>
+        <thead>
+          <tr><th>Plan</th><th>Payout</th><th>Amount</th><th>Duration</th><th>Notes</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Weekly ROI Plan</td><td>Paid every Friday</td><td>$5,000</td><td>12 months</td><td>Ideal for active income seekers</td></tr>
+          <tr><td>Monthly ROI Plan</td><td>Paid on the 1st of each month</td><td>$5,000</td><td>12 months</td><td>Stable long-term income</td></tr>
+          <tr><td>Flexible Plan</td><td>Withdraw or reinvest anytime</td><td>$10,000</td><td>Ongoing</td><td>Tailored for portfolio builders</td></tr>
+        </tbody>
+      </table>
+
+      <p style="margin-top:12px;color:var(--muted)">Cost of 1 RoboTaxi: <strong>$25,000</strong>. <small>($1,000 off for military, first responders, healthcare workers, teachers, and students)</small></p>
+    </div>
+  </section>
+
+  <!-- RETURNS -->
+  <section class="container fade-in">
+    <h2>Projected Returns (Avg.)</h2>
+    <div class="grid">
+      <div>
+        <p class="lead">Returns are based on fleet averages and will vary by city, utilization and plan selected.</p>
+        <ul>
+          <li>💰 Daily gross revenue: <strong>$230</strong></li>
+          <li>💰 Monthly net (est.): <strong>≈ $1,800</strong></li>
+          <li>📈 Annual ROI: <strong>12–18%</strong></li>
+        </ul>
+        <p style="color:var(--muted);font-size:13px;margin-top:8px">Returns vary by plan and are provided for illustrative purposes only.</p>
+      </div>
+
+      <div>
+        <div class="card">
+          <h3 style="margin-top:0">What’s included</h3>
+          <ul class="benefits">
+            <li>Full operational management</li>
+            <li>Insurance & regulatory compliance</li>
+            <li>Charging & fleet logistics</li>
+            <li>Transparent reporting dashboard</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="container fade-in">
+    <h2>Testimonials</h2>
+    <div class="grid">
+      <div>
+        <blockquote>
+          "RoboFleet made EV investing simple — consistent returns, no effort."<br>
+          — Ray T., Texas
+        </blockquote>
+      </div>
+      <div>
+        <blockquote>
+          "I set my mama up for retirement, thanks to this."<br>
+          — Jesu P., California
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="container fade-in">
+    <h2>Ready to build autonomous income?</h2>
+    <p class="lead">Contact us to learn more or request the detailed investor packet.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+      <a class="btn btn-primary" href="mailto:contactrobotaxiteam@gmail.com">Contact: contactrobotaxiteam@gmail.com</a>
+      <a class="btn btn-ghost" href="#guide">Download Investor Guide</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>📜 SEC-aligned investor disclosure available on request • 🔒 Payments & data secured</p>
+      <p style="margin-top:6px">© RoboFleet Investment</p>
+    </div>
+  </footer>
+
+</body>
+</html>
